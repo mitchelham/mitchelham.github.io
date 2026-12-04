@@ -1,0 +1,1316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秀芬婶儿我有些架不住了_乡村生活记录_真实家庭影像</title>
+<meta name="description" content="秀芬婶儿我有些架不住了官方网站，专注乡村家庭生活影像记录，原创高清短视频与真实故事，与企业创作者共建温暖内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Ccircle cx='32' cy='30' r='11' fill='%23fde68a'/%3E%3Cpath d='M14 52c4-10 12-14 18-14s14 4 18 14z' fill='%23fef3c7'/%3E%3C/svg%3E">
+<style>
+:root{
+  --amber:#c2410c;
+  --amber-deep:#7c2d12;
+  --amber-soft:#f59e0b;
+  --cream:#fdf6ec;
+  --cream-2:#f7ecdc;
+  --ink:#2b2118;
+  --ink-soft:#6b5a4b;
+  --line:#e8d9c6;
+  --card:#fffdf9;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(124,45,18,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0 0 .5em;line-height:1.3;font-weight:800}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+
+/* ---------- 吸顶：公告 + 页头 ---------- */
+.sticky-wrap{
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 4px 18px rgba(124,45,18,.08);
+}
+.notice-bar{
+  background:linear-gradient(90deg,var(--amber-deep),var(--amber) 55%,var(--amber-soft));
+  color:#fff7ea;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.notice-bar .notice-inner{
+  max-width:1200px;margin:0 auto;padding:.5rem 1.25rem;
+  display:flex;align-items:center;gap:.75rem;
+  overflow:hidden;
+}
+.notice-tag{
+  flex:0 0 auto;
+  background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;
+  padding:.05rem .6rem;
+  font-weight:700;
+  font-size:.74rem;
+}
+.notice-track{flex:1 1 auto;overflow:hidden;white-space:nowrap;}
+.notice-track span{
+  display:inline-block;
+  padding-left:100%;
+  animation:marquee 26s linear infinite;
+}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
+
+header.site-head{
+  background:rgba(253,246,236,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.25rem;
+  display:flex;align-items:center;gap:1.25rem;
+}
+.brand{
+  display:flex;align-items:center;gap:.6rem;flex:0 0 auto;
+}
+.brand-logo{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(135deg,var(--amber),var(--amber-soft));
+  display:grid;place-items:center;color:#fff;font-weight:900;font-size:1.15rem;
+  box-shadow:0 6px 16px rgba(194,65,12,.28);
+}
+.brand-text b{display:block;font-size:1.05rem;letter-spacing:.01em}
+.brand-text small{color:var(--ink-soft);font-size:.72rem;letter-spacing:.08em}
+nav.main-nav{display:flex;gap:.2rem;flex:1 1 auto;flex-wrap:wrap}
+nav.main-nav a{
+  padding:.35rem .7rem;border-radius:999px;font-size:.9rem;color:var(--ink-soft);
+  transition:.2s;
+}
+nav.main-nav a:hover{background:var(--cream-2);color:var(--amber-deep)}
+.head-tools{display:flex;align-items:center;gap:.55rem;flex:0 0 auto}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .45rem .3rem .8rem;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;width:150px;font-size:.85rem;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--amber);color:#fff;border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;
+}
+.btn-ghost{
+  border:1px solid var(--amber);color:var(--amber);background:transparent;
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  transition:.2s;
+}
+.btn-ghost:hover{background:var(--amber);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:40px;height:38px;font-size:1.1rem;color:var(--amber-deep);
+}
+.mobile-panel{display:none;border-top:1px solid var(--line);background:var(--cream)}
+.mobile-panel.open{display:block}
+.mobile-panel nav{display:flex;flex-direction:column;padding:.5rem 1.25rem 1rem}
+.mobile-panel nav a{padding:.55rem .2rem;border-bottom:1px dashed var(--line);font-size:.95rem}
+.mobile-panel .m-search{display:flex;gap:.5rem;padding:.6rem 1.25rem 0}
+.mobile-panel .m-search input{flex:1;border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:.9rem;outline:0}
+
+/* anchor offset for sticky */
+section[id],div[id].anchor{scroll-margin-top:118px}
+
+/* ---------- generic ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.25rem}
+.section{padding:3.2rem 0}
+.section-head{margin-bottom:1.6rem;max-width:760px}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.16em;font-weight:700;
+  color:var(--amber);text-transform:uppercase;margin-bottom:.5rem;
+}
+h1{font-size:clamp(1.9rem,4.4vw,3.4rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem)}
+h3{font-size:1.08rem}
+.lead{color:var(--ink-soft);font-size:1.02rem}
+.kw{color:var(--amber-deep);font-weight:700}
+
+/* ---------- HERO ---------- */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(245,158,11,.22),transparent 60%),
+    radial-gradient(900px 380px at 0% 110%,rgba(194,65,12,.14),transparent 65%),
+    var(--cream);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:2.6rem;align-items:center;padding:3.4rem 0 3.6rem;
+}
+.hero-copy h1{margin-bottom:.6rem}
+.hero-copy .tagline{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .8rem;font-size:.8rem;color:var(--amber-deep);font-weight:700;
+  margin-bottom:1rem;
+}
+.hero-copy .tagline i{width:8px;height:8px;border-radius:50%;background:var(--amber-soft);display:inline-block}
+.hero-copy p.intro{color:var(--ink-soft);font-size:1rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.8rem}
+.btn-primary{
+  border:0;background:linear-gradient(135deg,var(--amber),var(--amber-soft));
+  color:#fff;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  box-shadow:0 10px 22px rgba(194,65,12,.28);transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-line{
+  border:1.5px solid var(--amber-deep);color:var(--amber-deep);background:#fff;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:.2s;
+}
+.btn-line:hover{background:var(--amber-deep);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;max-width:520px}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;
+  box-shadow:0 4px 14px rgba(124,45,18,.05);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--amber-deep);letter-spacing:-.01em}
+.stat span{font-size:.76rem;color:var(--ink-soft)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);background:#fff;
+}
+.hero-visual svg{width:100%;height:auto;display:block}
+.hero-visual figcaption{
+  padding:.75rem 1rem;font-size:.8rem;color:var(--ink-soft);
+  border-top:1px solid var(--line);background:#fffdf8;
+}
+.hero-floating{
+  position:absolute;left:16px;bottom:16px;color:#fff;
+  background:rgba(43,33,24,.72);backdrop-filter:blur(6px);
+  border-radius:12px;padding:.6rem .9rem;font-size:.8rem;max-width:80%;
+}
+.hero-floating b{display:block;font-size:.92rem;margin-bottom:.15rem}
+
+/* ---------- 焦点 / 推荐 ---------- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.6rem;align-items:start}
+.focus-main{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.focus-main figure{margin:0;position:relative}
+.focus-main figcaption{padding:1rem 1.15rem 1.25rem}
+.focus-main h3{font-size:1.25rem;margin-bottom:.35rem}
+.meta-row{display:flex;flex-wrap:wrap;gap:.35rem .7rem;font-size:.78rem;color:var(--ink-soft);margin-bottom:.6rem}
+.tag{
+  display:inline-block;background:var(--cream-2);color:var(--amber-deep);
+  border-radius:999px;padding:.05rem .55rem;font-size:.72rem;font-weight:600;
+}
+.focus-list{display:flex;flex-direction:column;gap:.85rem}
+.mini-card{
+  display:grid;grid-template-columns:80px minmax(0,1fr);gap:.85rem;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.7rem;
+  transition:.22s;align-items:center;
+}
+.mini-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#f0d4b8}
+.mini-thumb{
+  width:80px;height:60px;border-radius:10px;overflow:hidden;background:var(--cream-2);
+}
+.mini-thumb svg{width:100%;height:100%;display:block}
+.mini-card h4{font-size:.95rem;margin:0 0 .2rem}
+.mini-card p{font-size:.78rem;color:var(--ink-soft);margin:0}
+.mini-card .idx{font-size:.7rem;color:var(--amber);font-weight:800}
+
+/* ---------- 视频列表 ---------- */
+.video-list{display:flex;flex-direction:column;gap:1rem}
+.video-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.15rem;transition:.22s;
+}
+.video-item:hover{box-shadow:var(--shadow);border-color:#f0d4b8}
+.video-item.featured{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:1.2rem;align-items:center;background:linear-gradient(180deg,#fffdf9,#fdf3e6)}
+.video-item h3{margin-bottom:.3rem}
+.video-item .abs{color:var(--ink-soft);font-size:.9rem;margin-bottom:.55rem}
+.video-foot{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem .9rem;font-size:.78rem;color:var(--ink-soft)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.22rem .7rem;font-size:.76rem;color:var(--ink-soft);transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--amber);color:var(--amber-deep)}
+.act.on{background:var(--amber);border-color:var(--amber);color:#fff}
+.cover{border-radius:12px;overflow:hidden;background:var(--cream-2);position:relative}
+.cover svg{width:100%;height:auto;display:block}
+.play-badge{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.9);
+  display:grid;place-items:center;color:var(--amber-deep);font-size:1rem;
+  box-shadow:0 6px 18px rgba(0,0,0,.15);
+}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .95rem;font-size:.84rem;color:var(--ink-soft);transition:.18s;
+}
+.chip.on,.chip:hover{background:var(--amber-deep);border-color:var(--amber-deep);color:#fff}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;
+}
+.topic .status{
+  align-self:flex-start;font-size:.72rem;font-weight:700;color:#fff;
+  background:var(--amber);border-radius:999px;padding:.1rem .6rem;
+}
+.topic .status.soon{background:#8a7a68}
+.topic ul{font-size:.86rem;color:var(--ink-soft);padding-left:1.1rem}
+.topic ul li{margin-bottom:.25rem}
+
+/* ---------- 作者 ---------- */
+.author-line{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.author{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;gap:.55rem;transition:.22s;
+}
+.author:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.avatar{
+  width:52px;height:52px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+}
+.author .who{display:flex;align-items:center;gap:.7rem}
+.author .who b{font-size:.98rem}
+.author .who small{color:var(--ink-soft);font-size:.75rem;display:block}
+.author p{font-size:.83rem;color:var(--ink-soft);margin:0}
+.author .nums{display:flex;gap:.9rem;font-size:.76rem;color:var(--amber-deep);font-weight:700}
+.link-btn{
+  border:0;background:transparent;color:var(--amber);font-weight:700;font-size:.8rem;
+  padding:0;text-align:left;
+}
+.link-btn:hover{text-decoration:underline}
+
+/* ---------- 短评 ---------- */
+.comments{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;
+  font-size:.88rem;
+}
+.comment .c-head{display:flex;align-items:center;gap:.55rem;margin-bottom:.45rem}
+.c-dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.75rem;color:#fff;font-weight:700}
+.comment .c-head b{font-size:.85rem}
+.comment .c-head small{color:var(--ink-soft);font-size:.72rem;margin-left:auto}
+.comment p{margin:0;color:var(--ink-soft)}
+
+/* ---------- 品牌解析（长文） ---------- */
+.prose{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem clamp(1.1rem,3vw,2.4rem);box-shadow:var(--shadow);
+}
+.prose h3{margin-top:1.4rem;color:var(--amber-deep)}
+.prose h3:first-of-type{margin-top:.4rem}
+.prose p{color:#4a3d31;font-size:.96rem}
+.prose .pull{
+  border-left:4px solid var(--amber-soft);background:var(--cream-2);
+  padding:.8rem 1.1rem;border-radius:0 12px 12px 0;font-size:.9rem;color:var(--amber-deep);
+}
+
+/* ---------- 动态 / 合作 ---------- */
+.news-list{list-style:none;padding:0;display:flex;flex-direction:column;gap:.8rem}
+.news-list li{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  align-items:start;
+}
+.news-list time{font-size:.78rem;color:var(--amber);font-weight:700}
+.news-list b{font-size:.92rem}
+.news-list p{font-size:.82rem;color:var(--ink-soft);margin:.15rem 0 0}
+.partner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.9rem}
+.partner{
+  background:var(--card);border:1px dashed var(--line);border-radius:14px;
+  padding:1rem;text-align:center;font-weight:700;font-size:.9rem;color:var(--ink-soft);
+}
+.partner small{display:block;font-weight:400;font-size:.72rem;color:#9a8а78}
+.partner small{color:#9a8a78}
+
+/* ---------- FAQ ---------- */
+.faq{display:flex;flex-direction:column;gap:.6rem;max-width:860px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+}
+.faq summary{font-weight:700;font-size:.94rem;cursor:pointer;color:var(--ink);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋";color:var(--amber);font-weight:800;margin-right:.5rem}
+.faq details[open] summary::before{content:"－"}
+.faq details p{margin:.6rem 0 0;font-size:.86rem;color:var(--ink-soft)}
+
+/* ---------- submit / contact ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--amber-deep),var(--amber));
+  color:#fff8ec;border-radius:22px;padding:2rem 1.6rem;
+  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#ffe9cf;margin:0;font-size:.92rem}
+.cta-band .cta-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-band .btn-line{border-color:#fff;color:#fff;background:transparent}
+.cta-band .btn-line:hover{background:#fff;color:var(--amber-deep)}
+.cta-band .btn-primary{background:#fff;color:var(--amber-deep);box-shadow:none}
+
+/* ---------- footer ---------- */
+footer.site-foot{
+  background:#241a12;color:#d8c7b6;margin-top:2rem;padding:2.6rem 0 1.4rem;font-size:.86rem;
+}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:2rem}
+footer h4{color:#ffe9cf;font-size:.95rem;margin-bottom:.7rem}
+footer a:hover{color:var(--amber-soft)}
+.foot-links{display:flex;flex-direction:column;gap:.4rem}
+.foot-bottom{
+  border-top:1px solid #3a2b20;margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;
+  font-size:.76rem;color:#a08a76;
+}
+
+/* ---------- toast & modal ---------- */
+#toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.85rem;opacity:0;pointer-events:none;transition:.28s;z-index:9999;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(36,26,18,.55);z-index:9998;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;color:var(--amber-deep)}
+.modal p{font-size:.88rem;color:var(--ink-soft)}
+.modal .close-x{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--cream-2);
+  width:32px;height:32px;border-radius:50%;font-size:1rem;color:var(--ink-soft);
+}
+.modal label{display:block;font-size:.82rem;font-weight:700;margin:.7rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;
+  font-size:.88rem;font-family:inherit;outline:0;background:#fff;
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal .modal-actions{display:flex;gap:.6rem;margin-top:1rem;justify-content:flex-end}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--amber);color:#fff;font-size:1.05rem;
+  box-shadow:0 8px 22px rgba(194,65,12,.35);display:none;z-index:900;
+}
+#toTop.show{display:block}
+
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0}
+  .focus-grid{grid-template-columns:1fr}
+  .video-item.featured{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  nav.main-nav{display:none}
+  .search-box{display:none}
+  .burger{display:block}
+  .head-tools .btn-ghost{display:none}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .news-list li{grid-template-columns:1fr}
+  .mini-card{grid-template-columns:64px minmax(0,1fr)}
+  .mini-thumb{width:64px;height:48px}
+  .section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="notice-bar" id="notice">
+    <div class="notice-inner">
+      <span class="notice-tag">公告</span>
+      <div class="notice-track">
+        <span>「秀芬婶儿我有些架不住了」12 月更新：新增《灶台边的第二十二个冬天》正片上线 · 冬季专题《围着火炉说说话》开始征稿 · 创作者扶持计划第三期报名开放 · 官方高清片源批量下载功能已启用 · 社区投票「年度最暖一幕」进入终选</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="秀芬婶儿我有些架不住了官方网站首页">
+        <span class="brand-logo">秀</span>
+        <span class="brand-text"><b>秀芬婶儿我有些架不住了</b><small>官方网站 · 乡村家庭影像</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#videos">精选视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#story">品牌故事</a>
+        <a href="#comments">社区口碑</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="btn-ghost" id="submitTop" type="button">投稿入口</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-panel" id="mobilePanel">
+      <div class="m-search">
+        <input id="mSearchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="移动端站内搜索">
+        <button class="btn-ghost" id="mSearchBtn" type="button">搜索</button>
+      </div>
+      <nav aria-label="移动端导航">
+        <a href="#videos">精选视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#story">品牌故事</a>
+        <a href="#comments">社区口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#submit">投稿与联系</a>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ============ S2 品牌首屏 ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="tagline"><i></i>官方网站 · 企业级乡村内容平台</span>
+        <h1 id="heroTitle">秀芬婶儿我有些架不住了</h1>
+        <p class="intro">一个认真记录灶台、院坝与庄稼地的视频品牌。我们把乡村生活里那些“快架不住了”的时刻拍下来，让它们被看见、被理解，也被温柔地接住。这里是品牌官网，也是每一位创作者的共同客厅。</p>
+        <p class="intro"><span class="kw">秀芬婶儿我有些架不住了</span>深耕乡村家庭生活这一垂直领域，坚持原创、正版、高清，为创作者提供稳定的内容生态与成长陪伴。</p>
+        <div class="hero-actions">
+          <button class="btn-primary" id="watchBtn" type="button">观看品牌正片</button>
+          <a class="btn-line" href="#creators">认识创作者</a>
+          <a class="btn-line" href="#submit">投稿报名</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat" role="listitem"><b>1,286</b><span>累计原创视频</span></div>
+          <div class="stat" role="listitem"><b>58.4万</b><span>社区创作者关注</span></div>
+          <div class="stat" role="listitem"><b>4.9<span style="font-size:.9rem">/5</span></b><span>用户口碑评分</span></div>
+        </div>
+      </div>
+
+      <figure class="hero-visual" style="margin:0">
+        <svg viewBox="0 0 720 540" role="img" aria-label="黄昏时分乡村院坝里秀芬婶儿在灶台前忙碌的场景插画" width="720" height="540">
+          <defs>
+            <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f9c46b"/>
+              <stop offset=".55" stop-color="#f0935a"/>
+              <stop offset="1" stop-color="#c2410c"/>
+            </linearGradient>
+            <linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7c3f1d"/>
+              <stop offset="1" stop-color="#4a2412"/>
+            </linearGradient>
+            <radialGradient id="lampA" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#ffe9b0" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="720" height="540" fill="url(#skyA)"/>
+          <circle cx="560" cy="120" r="58" fill="#fff4d8" opacity=".9"/>
+          <circle cx="560" cy="120" r="96" fill="url(#lampA)"/>
+          <path d="M0 330 Q140 268 286 322 T720 300 V540 H0 Z" fill="url(#hillA)"/>
+          <path d="M0 400 Q180 350 360 396 T720 380 V540 H0 Z" fill="#31200f" opacity=".85"/>
+          <!-- 房屋 -->
+          <rect x="86" y="286" width="228" height="140" rx="6" fill="#3a2415"/>
+          <path d="M70 292 L200 214 L330 292 Z" fill="#5b3520"/>
+          <rect x="122" y="330" width="52" height="52" fill="#ffca7a" opacity=".85"/>
+          <rect x="228" y="330" width="52" height="52" fill="#ffca7a" opacity=".6"/>
+          <!-- 烟囱 -->
+          <rect x="268" y="232" width="22" height="48" fill="#4a2b19"/>
+          <circle cx="290" cy="216" r="12" fill="#e8d6c2" opacity=".5"/>
+          <circle cx="304" cy="196" r="16" fill="#e8d6c2" opacity=".36"/>
+          <circle cx="320" cy="172" r="20" fill="#e8d6c2" opacity=".24"/>
+          <!-- 灶台与人 -->
+          <ellipse cx="470" cy="452" rx="150" ry="26" fill="#1f140b" opacity=".4"/>
+          <rect x="392" y="356" width="160" height="86" rx="10" fill="#6b4326"/>
+          <rect x="412" y="374" width="52" height="46" rx="6" fill="#2b1a0d"/>
+          <ellipse cx="438" cy="398" rx="26" ry="18" fill="#ff9c3f"/>
+          <ellipse cx="438" cy="402" rx="14" ry="9" fill="#ffd98a"/>
+          <!-- 人物剪影 -->
+          <circle cx="516" cy="318" r="24" fill="#2b1a0d"/>
+          <path d="M486 452 q0-78 30-96 q30 18 30 96 z" fill="#3d2614"/>
+          <path d="M478 372 q38 -18 76 0" stroke="#c2410c" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path d="M500 352 q16 -10 32 0" stroke="#e8b173" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <!-- 蒸汽 -->
+          <path d="M430 350 q-10 -26 6 -44" stroke="#fff1d8" stroke-width="5" fill="none" opacity=".7" stroke-linecap="round"/>
+          <path d="M452 344 q10 -30 -4 -52" stroke="#fff1d8" stroke-width="5" fill="none" opacity=".55" stroke-linecap="round"/>
+          <!-- 树 -->
+          <path d="M636 452 V330" stroke="#3a2415" stroke-width="12" stroke-linecap="round"/>
+          <circle cx="636" cy="312" r="46" fill="#2f4a22"/>
+          <circle cx="606" cy="336" r="32" fill="#3d5c2b"/>
+          <circle cx="666" cy="338" r="30" fill="#3d5c2b"/>
+          <!-- 地面纹理 -->
+          <path d="M0 470 Q200 452 400 470 T720 462" stroke="#e8b173" stroke-width="2" fill="none" opacity=".3"/>
+          <path d="M0 500 Q200 484 400 500 T720 494" stroke="#e8b173" stroke-width="2" fill="none" opacity=".2"/>
+        </svg>
+        <div class="hero-floating">
+          <b>《灶台边的第二十二个冬天》</b>
+          品牌年度纪录正片 · 高清首播
+        </div>
+        <figcaption>拍于去年立冬前的傍晚：秀芬婶儿一边添柴，一边说“有些架不住了，可还得把饭做完”。这句话后来成了我们的品牌名。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ S3 精选视频（重点大图 + 文字列表） ============ -->
+  <section class="section" id="videos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Featured · 精品内容</span>
+        <h2>本周精选：那些“架不住”的真实瞬间</h2>
+        <p class="lead">「秀芬婶儿我有些架不住了」的每一支视频都来自真实家庭现场。我们不做摆拍，只把镜头放低一点，等生活自己开口。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="视频标签筛选">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="日常" type="button">日常记录</button>
+        <button class="chip" data-filter="访谈" type="button">人物访谈</button>
+        <button class="chip" data-filter="技巧" type="button">实用技巧</button>
+        <button class="chip" data-filter="治愈" type="button">治愈影像</button>
+      </div>
+
+      <div class="video-list" id="videoList">
+
+        <article class="video-item featured" data-tags="日常 治愈">
+          <div class="cover">
+            <svg viewBox="0 0 480 270" role="img" aria-label="秀芬婶儿在冬日灶台边揉面的封面插画" width="480" height="270">
+              <rect width="480" height="270" fill="#f7ecdc"/>
+              <rect x="30" y="30" width="420" height="210" rx="12" fill="#fff8ee"/>
+              <ellipse cx="240" cy="222" rx="160" ry="20" fill="#e8d9c6"/>
+              <rect x="120" y="140" width="240" height="66" rx="10" fill="#b07b4d"/>
+              <ellipse cx="240" cy="140" rx="98" ry="20" fill="#e8c69c"/>
+              <ellipse cx="240" cy="136" rx="62" ry="16" fill="#f7e2c4"/>
+              <circle cx="240" cy="90" r="30" fill="#f2c9a0"/>
+              <path d="M204 90 q0 -40 36 -40 q36 0 36 40 q-8 -16 -36 -16 q-28 0 -36 16z" fill="#4a2b19"/>
+              <path d="M186 176 q54 -34 108 0" stroke="#c2410c" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <circle cx="240" cy="136" r="14" fill="#fff2dd"/>
+              <path d="M110 60 q30 -18 60 0" stroke="#e8b173" stroke-width="4" fill="none"/>
+              <path d="M330 72 q26 16 54 4" stroke="#e8b173" stroke-width="4" fill="none"/>
+            </svg>
+            <span class="play-badge" aria-hidden="true">▶</span>
+          </div>
+          <div>
+            <div class="meta-row">
+              <span class="tag">日常记录</span><span>作者：秀芬婶儿本人</span><span>12:48</span>
+            </div>
+            <h3>灶台边的第二十二个冬天：一锅面，一屋子的热气</h3>
+            <p class="abs">零下六度的清晨，秀芬婶儿照旧五点起床发面。镜头记录了她从和面到出锅的完整过程，也记录了她那句被网友反复引用的“日子是揉出来的”。</p>
+            <div class="video-foot">
+              <span>播放 42.6万</span>
+              <span>点赞 <b data-like>8621</b></span>
+              <span>收藏 <b data-fav>3120</b></span>
+              <button class="act" data-act="like" type="button">👍 点赞</button>
+              <button class="act" data-act="fav" type="button">☆ 收藏</button>
+              <button class="act" data-act="comment" type="button">💬 评论</button>
+              <button class="act" data-act="share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-item" data-tags="访谈">
+          <div class="meta-row">
+            <span class="tag">人物访谈</span><span>作者：编导小满</span><span>18:20</span>
+          </div>
+          <h3>和秀芬婶儿聊了三小时：什么叫“架不住了还得架着”</h3>
+          <p class="abs">一次没有脚本的长谈。她说起年轻时外出打工、后来回村带娃、再到现在被几十万人惦记着，中间停顿了七次。</p>
+          <div class="video-foot">
+            <span>播放 28.1万</span>
+            <span>点赞 <b data-like>5402</b></span>
+            <span>收藏 <b data-fav>2077</b></span>
+            <button class="act" data-act="like" type="button">👍 点赞</button>
+            <button class="act" data-act="fav" type="button">☆ 收藏</button>
+            <button class="act" data-act="comment" type="button">💬 评论</button>
+            <button class="act" data-act="share" type="button">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-tags="技巧">
+          <div class="meta-row">
+            <span class="tag">实用技巧</span><span>作者：农事阿海</span><span>09:36</span>
+          </div>
+          <h3>冬天的菜窖怎么存白菜不烂心？跟着婶儿学三招</h3>
+          <p class="abs">从选菜、晾晒到码放角度，一步一步拍清楚。评论区已经有人照做成功，说存到了第二年开春。</p>
+          <div class="video-foot">
+            <span>播放 19.7万</span>
+            <span>点赞 <b data-like>4188</b></span>
+            <span>收藏 <b data-fav>2661</b></span>
+            <button class="act" data-act="like" type="button">👍 点赞</button>
+            <button class="act" data-act="fav" type="button">☆ 收藏</button>
+            <button class="act" data-act="comment" type="button">💬 评论</button>
+            <button class="act" data-act="share" type="button">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-tags="治愈 日常">
+          <div class="meta-row">
+            <span class="tag">治愈影像</span><span>作者：院坝放映员</span><span>06:12</span>
+          </div>
+          <h3>雪落院坝的十分钟，没有解说，只有柴火声</h3>
+          <p class="abs">这是我们社区里被反复点开的“助眠片”。整段视频没有一句台词，靠的是火苗、风声和远处狗叫。</p>
+          <div class="video-foot">
+            <span>播放 33.4万</span>
+            <span>点赞 <b data-like>7304</b></span>
+            <span>收藏 <b data-fav>4890</b></span>
+            <button class="act" data-act="like" type="button">👍 点赞</button>
+            <button class="act" data-act="fav" type="button">☆ 收藏</button>
+            <button class="act" data-act="comment" type="button">💬 评论</button>
+            <button class="act" data-act="share" type="button">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-tags="技巧 日常">
+          <div class="meta-row">
+            <span class="tag">实用技巧</span><span>作者：秀芬婶儿本人</span><span>11:04</span>
+          </div>
+          <h3>一个人也能拍好做饭视频：手机三脚架的两个角度</h3>
+          <p class="abs">把设备预算压到最低，讲清楚“手部特写”和“侧后方全景”怎么切换，适合刚上传第一支片子的新人创作者。</p>
+          <div class="video-foot">
+            <span>播放 15.9万</span>
+            <span>点赞 <b data-like>3620</b></span>
+            <span>收藏 <b data-fav>2310</b></span>
+            <button class="act" data-act="like" type="button">👍 点赞</button>
+            <button class="act" data-act="fav" type="button">☆ 收藏</button>
+            <button class="act" data-act="comment" type="button">💬 评论</button>
+            <button class="act" data-act="share" type="button">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-tags="访谈 治愈">
+          <div class="meta-row">
+            <span class="tag">人物访谈</span><span>作者：编导小满</span><span>22:10</span>
+          </div>
+          <h3>三个返乡青年聊了聊：留下来，是不是一种“架不住”</h3>
+          <p class="abs">他们都在城里待过五年以上，最后又回来了。这期节目不劝人回村，只把选择的成本摊开说。</p>
+          <div class="video-foot">
+            <span>播放 24.3万</span>
+            <span>点赞 <b data-like>4907</b></span>
+            <span>收藏 <b data-fav>1855</b></span>
+            <button class="act" data-act="like" type="button">👍 点赞</button>
+            <button class="act" data-act="fav" type="button">☆ 收藏</button>
+            <button class="act" data-act="comment" type="button">💬 评论</button>
+            <button class="act" data-act="share" type="button">↗ 分享</button>
+          </div>
+        </article>
+
+      </div>
+      <p id="filterHint" style="font-size:.82rem;color:var(--ink-soft);margin-top:1rem">共 6 支精选视频，按标签可筛选。</p>
+    </div>
+  </section>
+
+  <!-- ============ S4 专题企划 ============ -->
+  <section class="section" id="topics" style="background:var(--cream-2)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Series · 专题企划</span>
+        <h2>冬季专题《围着火炉说说话》</h2>
+        <p class="lead">「秀芬婶儿我有些架不住了」每年冬天都会做一次长期企划：不追热点，只把镜头留给火炉边的对话。今年三个专题同步推进，欢迎创作者报名参与。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status">更新中 · 已发布 6 集</span>
+          <h3>灶台一年：跟着节气做饭</h3>
+          <p class="lead" style="font-size:.86rem">以二十四节气为线索，记录一个普通农家厨房的完整一年。</p>
+          <ul>
+            <li>立冬：一坛酸菜的封口仪式</li>
+            <li>小雪：腊味挂上房梁的第一天</li>
+            <li>大雪：给独居的三婆送一碗热汤</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">征稿中 · 截止 12 月 20 日</span>
+          <h3>我家的老物件</h3>
+          <p class="lead" style="font-size:.86rem">一件用了二十年以上的东西，配一段三分钟内的自述影像。</p>
+          <ul>
+            <li>入选作品将获官方高清修复与首页推荐</li>
+            <li>优秀投稿进入年度《架不住也要好好过》合辑</li>
+            <li>创作者可申请拍摄设备与差旅支持</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status soon">筹备中 · 明年 1 月上线</span>
+          <h3>院坝夜话第二季</h3>
+          <p class="lead" style="font-size:.86rem">把访谈搬到室外，在真正的星空下聊家庭、聊钱、聊离开与留下。</p>
+          <ul>
+            <li>新增“匿名来信”环节，由主播现场朗读</li>
+            <li>每期邀请一位社区创作者共同主持</li>
+            <li>开放现场观众报名，每期 8 个名额</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ S5 创作者矩阵 ============ -->
+  <section class="section" id="creators">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Creators · 创作者</span>
+        <h2>撑起这个内容生态的五个人</h2>
+        <p class="lead">「秀芬婶儿我有些架不住了」不是一个人的账号，而是一个持续运营的创作者社区。他们有的拍灶台，有的拍田埂，有的只负责把别人的故事剪好。</p>
+      </div>
+      <div class="author-line">
+
+        <article class="author">
+          <div class="who">
+            <span class="avatar" style="background:linear-gradient(135deg,#c2410c,#f59e0b)">秀</span>
+            <span><b>秀芬婶儿本人</b><small>品牌主理人 · 出镜</small></span>
+          </div>
+          <div class="nums"><span>作品 218</span><span>粉丝 24.6万</span></div>
+          <p>擅长把最普通的做饭过程拍出节奏感。她说自己不会表演，只是把每天要做的事重复一遍给人看。镜头里她常穿那件洗得发白的蓝布围裙，说话带一点川东口音，笑起来眼睛会眯成一条缝。</p>
+          <button class="link-btn" data-author="秀芬婶儿本人" type="button">查看作者档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="who">
+            <span class="avatar" style="background:linear-gradient(135deg,#2f4a22,#7c9c4a)">海</span>
+            <span><b>农事阿海</b><small>农技科普 · 出镜</small></span>
+          </div>
+          <div class="nums"><span>作品 164</span><span>粉丝 11.2万</span></div>
+          <p>本职是镇上的农技员，业余拍视频讲种植和储存。他的视频几乎不用滤镜，画面里全是泥和手。粉丝说他“讲得像隔壁大哥”，一条菜窖视频被转发到了十几个村群，也有人专门跑来问他化肥配比。</p>
+          <button class="link-btn" data-author="农事阿海" type="button">查看作者档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="who">
+            <span class="avatar" style="background:linear-gradient(135deg,#7c2d12,#e8b173)">满</span>
+            <span><b>编导小满</b><small>访谈 · 剪辑</small></span>
+          </div>
+          <div class="nums"><span>作品 96</span><span>粉丝 8.7万</span></div>
+          <p>从城市纪录片团队回到家乡，负责品牌的人物访谈线。她坚持访谈不写提纲，只带一台机器和两杯热茶。她剪片子有个习惯：保留受访者的停顿和沉默，因为“那些空白里才有真话”，也因此常被同事笑称太慢。</p>
+          <button class="link-btn" data-author="编导小满" type="button">查看作者档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="who">
+            <span class="avatar" style="background:linear-gradient(135deg,#3b5a7a,#9ec3e0)">放</span>
+            <span><b>院坝放映员</b><small>治愈影像 · 声音</small></span>
+          </div>
+          <div class="nums"><span>作品 132</span><span>粉丝 9.4万</span></div>
+          <p>专拍没有解说的环境影像：雨打瓦片、柴火燃烧、鸡鸣与远处的狗叫。他用两支麦克风分开收环境声和近场声，再在剪辑里做极轻的层次。很多观众说，看他的视频是“睡前仪式”，也有人留言说听着听着就睡着了。</p>
+          <button class="link-btn" data-author="院坝放映员" type="button">查看作者档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="who">
+            <span class="avatar" style="background:linear-gradient(135deg,#a3552f,#d98b5f)">禾</span>
+            <span><b>小禾的记事本</b><small>图文 · 社区运营</small></span>
+          </div>
+          <div class="nums"><span>作品 87</span><span>粉丝 6.1万</span></div>
+          <p>负责社区投稿和图文索引，也写品牌每期的编辑手记。她最擅长把一段三十分钟的素材提炼成三百字，让没时间看完的人也能抓住重点。她说自己最大的成就感，是让投稿的新人第一次收到“被认真读过”的回复。</p>
+          <button class="link-btn" data-author="小禾的记事本" type="button">查看作者档案 →</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 品牌故事 + 关键词解析（长文） ============ -->
+  <section class="section" id="story" style="background:var(--cream-2)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story · 品牌故事</span>
+        <h2>为什么叫「秀芬婶儿我有些架不住了」</h2>
+        <p class="lead">这九个字不是一句抱怨，而是一种被很多家庭共享的生活状态。我们把它做成品牌，是想让这种状态被认真对待。</p>
+      </div>
+
+      <div class="prose">
+        <h3>一、从一句口头禅到一个品牌名</h3>
+        <p>2021 年冬天，秀芬婶儿在老屋灶台前一边添柴一边说了句“我有些架不住了”。那天她刚从地里回来，猪还没喂，面还没发，手机里是孩子班主任的消息。拍摄的人本来只想记录一顿晚饭，结果这句话成了整支片子的核心。<span class="kw">秀芬婶儿我有些架不住了</span>后来被注册为品牌名，不是因为它好听，而是因为它足够具体——它指向的是千千万万个在厨房、在田里、在电话这头硬撑着的人。</p>
+        <p>作为一个从乡村家庭影像起步的视频品牌，我们没有宏大的叙事野心。我们只想把“架不住”的时刻拍得清楚一点：它可能是因为一场雨毁了半亩菜，也可能只是锅烧糊了、孩子在哭、电话那头没人接。这些时刻不值得被歌颂，但值得被记录。</p>
+
+        <h3>二、我们如何定义自己的内容生态</h3>
+        <p>在内容上，<span class="kw">秀芬婶儿我有些架不住了</span>官方网站把内容分成三条线：日常记录、人物访谈、实用技巧。日常记录线由秀芬婶儿本人主理，保持每周两更的稳定节奏；人物访谈线由编导小满负责，平均每月一到两期长篇；实用技巧线开放给社区创作者，从菜窖储存到手机拍摄都有覆盖。三条线共用一套审片标准：画面必须真实、声音必须清楚、信息必须有用。</p>
+        <p>我们不追求爆款逻辑。一支视频能不能上首页，看的不是点赞数，而是它是否提供了新的细节、是否尊重了被拍摄者、是否让人看完之后愿意给家里打个电话。这套标准让我们走得慢，但也让我们积累了相对扎实的口碑——很多观众是从第一支灶台视频一路看到现在的。</p>
+        <div class="pull">“架不住”不是失败，是提醒。提醒我们日子有重量，也提醒我们不必一个人扛。</div>
+
+        <h3>三、垂直领域里的持续运营</h3>
+        <p>乡村生活是一个看起来门槛很低、实际上很难做深的垂直领域。<span class="kw">秀芬婶儿我有些架不住了</span>能持续运营五年，靠的是三件小事：第一，所有出镜者都签署了肖像与内容授权，孩子的脸一律做遮挡处理；第二，每支视频保留原始环境声，不做过度配乐；第三，每季度公开一次内容方向说明，让社区知道我们在拍什么、为什么拍。</p>
+        <p>我们也在尝试把影响力用在具体的地方。去年冬天，品牌联合镇上三家合作社发起了“暖冬菜篮”计划，把视频里出现过的农产品做成小份装，收益的一部分回补给参与拍摄的家庭。这件事没有做大规模宣传，但有三百多位社区用户主动参与。对我们来说，这比任何数据都更能说明“值得信赖”这四个字的分量。</p>
+
+        <h3>四、给创作者的承诺</h3>
+        <p>如果你也想拍下自己家里的灶台、院坝和长辈，欢迎通过投稿入口联系我们。<span class="kw">秀芬婶儿我有些架不住了</span>会提供三样东西：一套基础拍摄清单、一次免费的线上剪辑答疑、以及一个不催更的发布节奏。我们相信好的内容需要时间，也相信创作者首先是一个要好好生活的人。官网的投稿通道全年开放，官方回复周期为七个工作日，未通过也会给出具体意见。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ S6 社区口碑（双列短评） ============ -->
+  <section class="section" id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community · 社区口碑</span>
+        <h2>他们看完之后说了什么</h2>
+        <p class="lead">以下评论来自「秀芬婶儿我有些架不住了」官方网站社区，未经修饰，保留原始语气。</p>
+      </div>
+      <div class="comments">
+
+        <article class="comment">
+          <div class="c-head"><span class="c-dot" style="background:#c2410c">林</span><b>林间小满</b><small>12 月 2 日</small></div>
+          <p>看第二十二个冬天那期，看到婶儿揉面的时候手背上的裂口，突然就想起我妈。她也是这么揉的，从来不戴手套。</p>
+        </article>
+
+        <article class="comment">
+          <div class="c-head"><span class="c-dot" style="background:#2f4a22">阿</span><b>阿海家的田</b><small>12 月 1 日</small></div>
+          <p>菜窖那期真的很实用，我照着码了两层，目前一颗没烂。建议官方多出这种能直接用的内容。</p>
+        </article>
+
+        <article class="comment">
+          <div class="c-head"><span class="c-dot" style="background:#7c2d12">城</span><b>城里来的阿哲</b><small>11 月 29 日</small></div>
+          <p>我在上海上班，每天通勤一小时，睡前就看院坝放映员的雪夜。没有解说反而更放松，已经连续听了一周。</p>
+        </article>
+
+        <article class="comment">
+          <div class="c-head"><span class="c-dot" style="background:#3b5a7a">慢</span><b>慢慢拍</b><small>11 月 28 日</small></div>
+          <p>作为刚上传第一支片子的人，手机三脚架那期帮我省了不少弯路。希望投稿入口能再标清楚一点审核时间。</p>
+        </article>
+
+        <article class="comment">
+          <div class="c-head"><span class="c-dot" style="background:#a3552f">三</span><b>三婆的邻居</b><small>11 月 26 日</small></div>
+          <p>送热汤那集我看哭了。我们村里也有独居老人，平时真的没人上门。这大概是视频能做出的一点实际意义。</p>
+        </article>
+
+        <article class="comment">
+          <div class="c-head"><span class="c-dot" style="background:#6b5a4b">北</span><b>北方来的风</b><small>11 月 24 日</small></div>
+          <p>整体很喜欢，唯一想提的是有些访谈太长，二十多分钟对通勤党不太友好，能不能出个十分钟精简版？</p>
+        </article>
+
+        <article class="comment">
+          <div class="c-head"><span class="c-dot" style="background:#8a5a2b">小</span><b>小院有光</b><small>11 月 22 日</small></div>
+          <p>买了暖冬菜篮，包装很朴素，附了一张手写的小卡片。这种细节比任何广告都让人愿意再买一次。</p>
+        </article>
+
+        <article class="comment">
+          <div class="c-head"><span class="c-dot" style="background:#2f4a22">木</span><b>木子李</b><small>11 月 20 日</small></div>
+          <p>关注三年了，从最开始模糊的手机画质到现在的稳定输出，能明显感觉到这个品牌在认真做事。加油。</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ S7 企业动态 + 合作品牌 ============ -->
+  <section class="section" id="news" style="background:var(--cream-2)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News · 官方发布</span>
+        <h2>企业动态与本月更新</h2>
+        <p class="lead">「秀芬婶儿我有些架不住了」的最新官方发布，包括内容更新、扶持计划与社区活动。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-12-01">2026.12.01</time>
+          <div><b>冬季专题《围着火炉说说话》正式上线</b><p>三个专题同步推进，其中《我家的老物件》面向全社区征稿，截止 12 月 20 日，入选作品将获得官方高清修复。</p></div>
+        </li>
+        <li>
+          <time datetime="2026-11-24">2026.11.24</time>
+          <div><b>创作者扶持计划第三期开放报名</b><p>本期提供 20 个名额，含设备借用、剪辑答疑与首页推荐位，报名通过投稿入口提交作品链接即可。</p></div>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026.11.15</time>
+          <div><b>官方高清片源批量下载功能启用</b><p>已授权合作机构可在官网后台按专题批量下载 1080P 正版片源，用于公益放映与在地文化活动。</p></div>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026.11.06</time>
+          <div><b>「年度最暖一幕」社区投票进入终选</b><p>共有 32 支作品进入终选，投票通道持续开放至 12 月 15 日，结果将在官网与社区同步公布。</p></div>
+        </li>
+      </ul>
+
+      <h3 style="margin-top:2.2rem">合作品牌与伙伴</h3>
+      <div class="partner-grid">
+        <div class="partner">镇农技推广站<small>内容共建</small></div>
+        <div class="partner">山野合作社<small>暖冬菜篮计划</small></div>
+        <div class="partner">县图书馆影像角<small>公益放映</small></div>
+        <div class="partner">慢火影像器材<small>设备支持</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 图文索引（图文交替） ============ -->
+  <section class="section" id="index">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Index · 图文索引</span>
+        <h2>没时间看片？先读这几段</h2>
+        <p class="lead">由小禾的记事本整理的图文摘要，帮你在三分钟内抓住「秀芬婶儿我有些架不住了」本月的重点内容。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <div class="cover" style="margin-bottom:.4rem">
+            <svg viewBox="0 0 480 270" role="img" aria-label="雪后院坝与晾晒腊味的插画" width="480" height="270">
+              <rect width="480" height="270" fill="#eef2f4"/>
+              <path d="M0 190 Q120 160 240 186 T480 176 V270 H0Z" fill="#fff"/>
+              <rect x="60" y="120" width="150" height="88" rx="6" fill="#3a2415"/>
+              <path d="M46 122 L135 66 L224 122Z" fill="#5b3520"/>
+              <path d="M46 122 L135 66 L224 122" stroke="#fff" stroke-width="7" fill="none" stroke-linejoin="round"/>
+              <rect x="252" y="96" width="6" height="112" fill="#6b4326"/>
+              <path d="M258 108 q46 8 96 0" stroke="#6b4326" stroke-width="4" fill="none"/>
+              <ellipse cx="284" cy="140" rx="12" ry="26" fill="#a83f2a"/>
+              <ellipse cx="316" cy="146" rx="12" ry="24" fill="#b8503a"/>
+              <ellipse cx="348" cy="138" rx="12" ry="26" fill="#a83f2a"/>
+              <circle cx="400" cy="60" r="24" fill="#fff" opacity=".9"/>
+          </svg>
+          </div>
+          <h3>腊味挂上房梁的第一天</h3>
+          <p style="font-size:.86rem;color:var(--ink-soft)">小雪之后，村里开始腌腊肉。本期摘要讲清楚选肉、抹盐、翻缸、晾挂四个步骤，附秀芬婶儿的比例笔记。</p>
+        </article>
+        <article class="topic">
+          <h3>关于“架不住”的五种解释</h3>
+          <p style="font-size:.86rem;color:var(--ink-soft)">在社区征集中，我们收到了两百多条对这句话的理解。有人说是累，有人说是撑，也有人说是终于有人看见自己了。</p>
+        </article>
+        <article class="topic">
+          <h3>一支视频的诞生：从素材到成片</h3>
+          <p style="font-size:.86rem;color:var(--ink-soft)">拆解《灶台一年》其中一集的完整流程：前期蹲点两天、拍摄四小时、剪辑三天、审片两轮，附时间表。</p>
+        </article>
+        <article class="topic">
+          <h3>社区新人常见问题汇总</h3>
+          <p style="font-size:.86rem;color:var(--ink-soft)">投稿要不要露脸、能不能用商用音乐、多久出审核结果——把最近被问得最多的十件事整理成一页。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq" style="background:var(--cream-2)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Help · 帮助中心</span>
+        <h2>关于官网与投稿的常见问答</h2>
+        <p class="lead">如果下面的内容没有回答你的问题，欢迎通过投稿与联系入口留言，官方会在三个工作日内回复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>「秀芬婶儿我有些架不住了」是个人账号还是企业品牌？</summary>
+          <p>它是持续运营的视频品牌，有官方网站、固定创作团队与审片标准。秀芬婶儿本人是品牌主理人与主要出镜者，日常记录线由她主理，访谈与技巧线由团队其他成员负责。</p>
+        </details>
+        <details>
+          <summary>投稿的题材有什么限制？</summary>
+          <p>我们欢迎真实、具体、有细节的乡村家庭生活影像。题材可以是做饭、农事、老人、孩子、手作、老物件，也接受城市创作者拍的“返乡”记录。涉及未成年人须做好面部遮挡，并确保监护人知情。</p>
+        </details>
+        <details>
+          <summary>投稿之后多久能收到回复？</summary>
+          <p>官方回复周期为七个工作日。未通过的作品也会收到具体意见，通常会指出画面、声音或信息密度上的问题。请勿重复提交同一支作品。</p>
+        </details>
+        <details>
+          <summary>可以下载官网的视频用于放映吗？</summary>
+          <p>公益放映与在地文化活动可在后台申请授权后批量下载正版片源。商业用途需单独联系，未经授权不得二次上传或剪辑使用。</p>
+        </details>
+        <details>
+          <summary>创作者扶持计划需要什么条件？</summary>
+          <p>没有粉丝数门槛，主要看作品的真实度与完成度。入选后可获得设备借用、剪辑答疑与首页推荐位。第三期报名开放至 12 月 20 日。</p>
+        </details>
+        <details>
+          <summary>视频里的音乐是原创的吗？</summary>
+          <p>品牌自制内容使用授权曲库与原创环境声。社区投稿请使用无版权或已授权音乐，并在提交时注明来源，避免版权争议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 投稿与联系 ============ -->
+  <section class="section" id="submit">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你家的故事，留在这里</h2>
+          <p>「秀芬婶儿我有些架不住了」官方网站全年开放投稿通道。不管你是拍了三年的老作者，还是今天才第一次举起手机，都欢迎上传。我们更在意你拍到了什么，而不是你用了什么设备。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn-primary" id="submitBtn" type="button">进入投稿入口</button>
+          <button class="btn-line" id="copyBtn" type="button">复制本站链接</button>
+          <button class="btn-line" id="reportBtn" type="button">反馈与举报</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>秀芬婶儿我有些架不住了</h4>
+        <p style="margin-bottom:.5rem">专注乡村家庭生活影像的视频品牌官方网站。坚持原创、正版、高清，与创作者一起持续运营一个有温度的内容生态。</p>
+        <p style="color:#a08a76;font-size:.78rem">合作与授权：brand@xiufen-studio.cn<br>投稿咨询：creator@xiufen-studio.cn</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <div class="foot-links">
+          <a href="#videos">精选视频</a>
+          <a href="#topics">专题企划</a>
+          <a href="#creators">创作者矩阵</a>
+          <a href="#story">品牌故事</a>
+          <a href="#faq">帮助中心</a>
+        </div>
+      </div>
+      <div>
+        <h4>社区与参与</h4>
+        <div class="foot-links">
+          <a href="#submit">投稿入口</a>
+          <a href="#news">企业动态</a>
+          <a href="#comments">社区口碑</a>
+          <a href="#index">图文索引</a>
+          <a href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 秀芬婶儿我有些架不住了 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：蜀ICP备2026001286号-1 · 川公网安备 51000000000000号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="modalClose" type="button" aria-label="关闭">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  panel.querySelectorAll('nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    });
+  });
+
+  /* 搜索反馈 */
+  function doSearch(val){
+    var q = (val || '').trim();
+    if(!q){ toast('请输入视频标题或创作者昵称'); return; }
+    var items = document.querySelectorAll('#videoList .video-item');
+    var hit = 0;
+    items.forEach(function(it){
+      var t = it.textContent || '';
+      if(t.indexOf(q) > -1){ it.style.display = ''; hit++; }
+      else { it.style.display = 'none'; }
+    });
+    var hint = document.getElementById('filterHint');
+    if(hit > 0){
+      hint.textContent = '找到 ' + hit + ' 支与「' + q + '」相关的视频。';
+      toast('已筛选出 ' + hit + ' 支相关视频');
+      document.getElementById('videos').scrollIntoView({behavior:'smooth'});
+    } else {
+      items.forEach(function(it){ it.style.display = ''; });
+      hint.textContent = '共 6 支精选视频，按标签可筛选。';
+      toast('暂未找到「' + q + '」相关内容，可换个关键词试试');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    doSearch(document.getElementById('searchInput').value);
+  });
+  document.getElementById('searchInput').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ doSearch(this.value); }
+  });
+  document.getElementById('mSearchBtn').addEventListener('click', function(){
+    doSearch(document.getElementById('mSearchInput').value);
+  });
+  document.getElementById('mSearchInput').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ doSearch(this.value); }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var videoItems = document.querySelectorAll('#videoList .video-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      videoItems.forEach(function(it){
+        var tags = it.getAttribute('data-tags') || '';
+        var show = (f === 'all') || tags.indexOf(f) > -1;
+        it.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      document.getElementById('filterHint').textContent = (f === 'all' ? '共 6 支精选视频，按标签可筛选。' : '「' + f + '」标签下共 ' + count + ' 支视频。');
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var type = btn.getAttribute('data-act');
+      var item = btn.closest('.video-item');
+      if(type === 'like'){
+        var likeNum = item.querySelector('[data-like]');
+        if(!likeNum) return;
+        var on = btn.classList.toggle('on');
+        var n = parseInt(likeNum.textContent.replace(/,/g,''),10) || 0;
+        n = on ? n + 1 : n - 1;
+        likeNum.textContent = n.toLocaleString('en-US');
+        btn.textContent = on ? '👍 已赞' : '👍 点赞';
+        toast(on ? '已点赞' : '已取消点赞');
+      } else if(type === 'fav'){
+        var favNum = item.querySelector('[data-fav]');
+        var fon = btn.classList.toggle('on');
+        if(favNum){
+          var m = parseInt(favNum.textContent.replace(/,/g,''),10) || 0;
+          m = fon ? m + 1 : m - 1;
+          favNum.textContent = m.toLocaleString('en-US');
+        }
+        btn.textContent = fon ? '★ 已收藏' : '☆ 收藏';
+        toast(fon ? '已加入收藏夹' : '已取消收藏');
+      } else if(type === 'comment'){
+        openModal('<h3 id="modalTitle">发表评论</h3><p>留下你看完这支视频的真实感受，官方会精选部分评论展示在社区口碑区。</p><label for="cmtName">昵称</label><input id="cmtName" placeholder="怎么称呼你"><label for="cmtText">评论内容</label><textarea id="cmtText" placeholder="不超过 200 字"></textarea><div class="modal-actions"><button class="btn-line" data-close type="button">取消</button><button class="btn-primary" id="cmtSend" type="button">提交评论</button></div>');
+        document.getElementById('cmtSend').addEventListener('click', function(){
+          var t = document.getElementById('cmtText').value.trim();
+          if(!t){ toast('评论内容不能为空'); return; }
+          closeModal();
+          toast('评论已提交，审核通过后将展示');
+        });
+      } else if(type === 'share'){
+        var link = 'https://xiufen-studio.cn/videos';
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(function(){ toast('链接已复制，可分享到微信 / 微博'); }).catch(function(){ toast('分享链接：' + link); });
+        } else {
+          toast('分享链接：' + link);
+        }
+      }
+    });
+  });
+
+  /* 作者弹窗 */
+  var authorData = {
+    '秀芬婶儿本人': ['品牌主理人，出镜。作品 218 支，粉丝 24.6 万。擅长把普通做饭过程拍出节奏感，坚持原始环境声与真实家庭现场。', '#c2410c'],
+    '农事阿海': ['镇农技员，农技科普线主理。作品 164 支，粉丝 11.2 万。视频几乎不用滤镜，专注种植、储存与农事实操。', '#2f4a22'],
+    '编导小满': ['访谈与剪辑负责人。作品 96 支，粉丝 8.7 万。坚持不写提纲的访谈方式，保留停顿与沉默，追求真实表达。', '#7c2d12'],
+    '院坝放映员': ['治愈影像创作者。作品 132 支，粉丝 9.4 万。专拍无解说环境影像，擅长双麦克风分层收音与极简剪辑。', '#3b5a7a'],
+    '小禾的记事本': ['图文与社区运营。作品 87 支，粉丝 6.1 万。负责投稿回复与编辑手记，擅长把长素材提炼成清晰的短摘要。', '#a3552f']
+  };
+  document.querySelectorAll('.author .link-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var name = b.getAttribute('data-author');
+      var d = authorData[name] || ['暂无档案', '#6b5a4b'];
+      openModal('<h3 id="modalTitle">' + name + '</h3><div style="display:flex;align-items:center;gap:.7rem;margin-bottom:.6rem"><span style="width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;background:' + d[1] + '">' + name.charAt(0) + '</span><span style="font-size:.82rem;color:var(--ink-soft)">「秀芬婶儿我有些架不住了」社区创作者</span></div><p>' + d[0] + '</p><div class="modal-actions"><button class="btn-primary" data-close type="button">知道了</button></div>');
+    });
+  });
+
+  /* 弹窗控制 */
+  var mask = document.getElementById('modalMask');
+  var content = document.getElementById('modalContent');
+  function openModal(html){
+    content.innerHTML = html;
+    mask.classList.add('open');
+    content.querySelectorAll('[data-close]').forEach(function(x){
+      x.addEventListener('click', closeModal);
+    });
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 观看正片按钮 */
+  document.getElementById('watchBtn').addEventListener('click', function(){
+    toast('正在加载高清正片《灶台边的第二十二个冬天》');
+    document.getElementById('videos').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 投稿按钮 */
+  function openSubmit(){
+    openModal('<h3 id="modalTitle">投稿入口</h3><p>填写基本信息即可提交。「秀芬婶儿我有些架不住了」官方网站全年开放，七个工作日内回复。</p><label for="subName">昵称</label><input id="subName" placeholder="你的称呼"><label for="subTitle">作品标题</label><input id="subTitle" placeholder="一句话说清你拍了什么"><label for="subType">内容类型</label><select id="subType"><option>日常记录</option><option>人物访谈</option><option>实用技巧</option><option>治愈影像</option><option>老物件自述</option></select><label for="subDesc">作品简介</label><textarea id="subDesc" placeholder="拍摄地点、时长、主要人物，以及你想表达的那件事"></textarea><div class="modal-actions"><button class="btn-line" data-close type="button">取消</button><button class="btn-primary" id="subSend" type="button">提交作品</button></div>');
+    document.getElementById('subSend').addEventListener('click', function(){
+      var n = document.getElementById('subName').value.trim();
+      var t = document.getElementById('subTitle').value.trim();
+      if(!n || !t){ toast('请填写昵称与作品标题'); return; }
+      closeModal();
+      toast('投稿已提交，官方将在七个工作日内回复');
+    });
+  }
+  document.getElementById('submitBtn').addEventListener('click', openSubmit);
+  document.getElementById('submitTop').addEventListener('click', openSubmit);
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = 'https://xiufen-studio.cn';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast('本站链接已复制'); }).catch(function(){ toast('复制失败，请手动选择地址栏链接'); });
+    } else {
+      toast('复制失败，请手动选择地址栏链接');
+    }
+  });
+
+  /* 反馈与举报 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('<h3 id="modalTitle">反馈与举报</h3><p>如果发现侵权、违规或内容错误，请告诉我们，官方会尽快核实处理。</p><label for="repType">问题类型</label><select id="repType"><option>内容侵权</option><option>信息错误</option><option>不适合展示</option><option>其他建议</option></select><label for="repText">具体说明</label><textarea id="repText" placeholder="请描述问题所在位置与具体情况"></textarea><div class="modal-actions"><button class="btn-line" data-close type="button">取消</button><button class="btn-primary" id="repSend" type="button">提交反馈</button></div>');
+    document.getElementById('repSend').addEventListener('click', function(){
+      var t = document.getElementById('repText').value.trim();
+      if(!t){ toast('请填写具体说明'); return; }
+      closeModal();
+      toast('反馈已收到，感谢你的监督');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* toast 触发在页面加载后提示一次 */
+  window.addEventListener('load', function(){
+    setTimeout(function(){ toast('公告：冬季专题《围着火炉说说话》已上线'); }, 900);
+  });
+})();
+</script>
+</body>
+              </html>
